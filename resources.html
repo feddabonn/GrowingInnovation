@@ -168,6 +168,15 @@
         @media (max-width: 600px) {
             .grid { grid-template-columns: 1fr; }
         }
+            /* Text sizes follow the iframe width, matched to the Rocketspark page (30 Nov 2026) */
+        body, .intro, .decks { font-size: clamp(14px, 1.8vw, 21px); }
+        .note, .section-sub { font-size: clamp(13px, 1.65vw, 19px); }
+        h2 { font-size: clamp(20px, 2.5vw, 28px); }
+        h3.group { font-size: clamp(14px, 1.7vw, 19px); }
+        .card-title { font-size: clamp(15px, 1.9vw, 22px); }
+        .card-question { font-size: clamp(14px, 1.7vw, 19px); }
+        .card-credit, .card-link { font-size: clamp(13px, 1.55vw, 17px); }
+        .footnote { font-size: clamp(13px, 1.6vw, 18px); }
     </style>
 </head>
 <body>
